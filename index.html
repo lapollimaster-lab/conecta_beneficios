@@ -25,7 +25,7 @@
 <link rel="preload" as="image" href="assets/img/hero-poster.webp" fetchpriority="high" media="(min-width: 821px)">
 <link rel="preload" as="image" href="assets/img/hero-poster-m.webp" fetchpriority="high" media="(max-width: 820px)">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=14">
+<link rel="stylesheet" href="assets/css/style.css?v=15">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://www.cartaoconecta.com.br/#org","name":"Conecta Benefícios","url":"https://www.cartaoconecta.com.br/","logo":"https://www.cartaoconecta.com.br/logo-conecta.png","areaServed":"BR","description":"Plataforma de benefícios em saúde, assistência, economia e Clube de Vantagens para pessoas, empresas, cooperativas e entidades de classe."},
@@ -96,69 +96,64 @@
   </div>
 </section>
 
-<section class="sec" id="dia-a-dia">
+<section class="sec" id="saude" aria-labelledby="bento-t">
   <div class="wrap">
-    <h2 class="h2"><span class="mk">Cuidar da saúde cabe no seu mês.</span></h2>
-    <p class="lead">Menos de R$ 2 por dia para resolver o que aparece no dia a dia.</p>
-    <div class="moments">
-      <article class="mo"><img src="assets/img/m-noite.webp" alt="Mãe medindo a febre do filho deitado na cama" width="1000" height="671" loading="lazy" decoding="async"><div class="mo__t"><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-h24"/></svg></span><h3>As crianças já dormiram e a dor de ouvido não passa?</h3></div><p>Fale com um médico por vídeo, até de madrugada.</p></article>
-      <article class="mo"><img src="assets/img/m-exame.webp" alt="Tubo de coleta de sangue nas mãos de um profissional de laboratório" width="1000" height="667" loading="lazy" decoding="async"><div class="mo__t"><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-exames"/></svg></span><h3>Precisou de um exame?</h3></div><p>Agende com desconto na Dasa, a maior rede de laboratórios do Brasil.</p></article>
-      <article class="mo"><img src="assets/img/m-farmacia.webp" alt="Cliente sendo atendida no balcão da farmácia" width="1000" height="667" loading="lazy" decoding="async"><div class="mo__t"><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-farmacia"/></svg></span><h3>Remédio pesando no orçamento?</h3></div><p>Use o desconto nas farmácias parceiras, todo mês.</p></article>
-    </div>
-    <div class="inline-cta"><p><b>Tudo isso a partir de R$ 39,90/mês.</b> Contratou, já pode usar.</p><a class="btn btn--p" href="#planos">Ver planos</a></div>
-  </div>
-</section>
-
-<section class="sec" id="saude" style="padding-top:0">
-  <div class="wrap">
-    <div class="saude-head"><h2 class="h2"><span class="mk">Consulta com médico por vídeo, de onde você estiver.</span></h2>
-      <p class="lead">Sem fila e sem deslocamento. Você fala com um médico por vídeo, até de madrugada.</p></div>
-    <div class="vid">
-      <video id="teleVideo" muted loop playsinline preload="none" poster="assets/img/tele-poster.webp?v=14"
-        data-hd="https://videos.pexels.com/video-files/5867211/5867211-hd_2048_1080_25fps.mp4"
-        data-sd="https://videos.pexels.com/video-files/5867211/5867211-sd_960_506_25fps.mp4"
-        aria-label="Mãe e filho em videoconsulta com a médica pelo notebook"></video>
-      <button class="vbtn" id="teleVbtn" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
-    </div>
-    <div class="rows rows--grid">
-        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-h24"/></svg></span><div><h3>Pronto atendimento 24/7</h3><p>Para urgências simples, a qualquer hora.</p></div></div>
-        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-medico"/></svg></span><div><h3>Especialistas com hora marcada</h3><p>Teleconsultas básicas ou ampliadas, conforme o plano.</p></div></div>
-        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-psico"/></svg></span><div><h3>Psicólogos</h3><p>Telepsicologia com privacidade, sem sair de casa.</p></div></div>
-        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-nutri"/></svg></span><div><h3>Telenutrição</h3><p>Orientação nutricional sem sair de casa.</p></div></div>
-      </div>
-  </div>
-</section>
-
-<section class="sec" id="beneficios" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="h2"><span class="mk">Muito além da consulta.</span></h2>
-    <p class="lead">Proteção para a família e economia no dia a dia, no mesmo cartão. Tudo por menos de R$ 2 por dia.</p>
-    <div class="cols cols--panels">
-      <div class="panel panel--lilas">
-        <h3 class="col__t">Cuidado e proteção</h3>
-        <ul class="plist">
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-odonto"/></svg></span><div><b>Odontologia</b><small>SOS Dental em todos os planos, ampliada no Pleno</small></div></li>
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-pet"/></svg></span><div><b>Pet</b><small>Telepet no Viva +, veterinária ampliada no Pleno</small></div></li>
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-protecao"/></svg></span><div><b>Assistência funeral</b><small>Apoio à família, com dependentes no Viva + e Pleno</small></div></li>
+    <div class="sec-head"><h2 class="h2" id="bento-t"><span class="mk">Tudo o que a sua família precisa, em um só cartão.</span></h2>
+      <p class="lead">Médico 24h, especialistas, exames e farmácia com desconto. Menos de R$ 2 por dia.</p></div>
+    <div class="bento">
+      <article class="tile tile--video">
+        <div class="tile__media vid">
+          <video id="teleVideo" muted loop playsinline preload="none" poster="assets/img/tele-poster.webp?v=13"
+            data-hd="https://videos.pexels.com/video-files/5867211/5867211-hd_2048_1080_25fps.mp4"
+            data-sd="https://videos.pexels.com/video-files/5867211/5867211-sd_960_506_25fps.mp4"
+            aria-label="Mãe e filho em videoconsulta com a médica pelo notebook"></video>
+          <button class="vbtn" id="teleVbtn" type="button" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+        </div>
+        <div class="tile__body tile__body--row"><span class="ico"><svg aria-hidden="true"><use href="#i-h24"/></svg></span><div><h3>Médico por vídeo, 24 horas</h3><p>Pronto atendimento a qualquer hora e especialistas com hora marcada. Sem fila, sem sair de casa.</p></div></div>
+      </article>
+      <article class="tile tile--photo"><img src="assets/img/m-noite.webp" alt="Mãe medindo a febre do filho deitado na cama" width="1000" height="671" loading="lazy" decoding="async"><div class="tile__body"><h3>Febre de madrugada?</h3><p>Fale com um médico agora, pelo celular.</p></div></article>
+      <article class="tile tile--roxo"><span class="ico ico--branco"><svg aria-hidden="true"><use href="#i-psico"/></svg></span><h3>Psicólogo e nutricionista por vídeo</h3><p>Telepsicologia e telenutrição em todos os planos.</p></article>
+      <article class="tile tile--photo"><img src="assets/img/m-exame.webp" alt="Tubo de coleta de sangue nas mãos de um profissional de laboratório" width="1000" height="667" loading="lazy" decoding="async"><div class="tile__body"><h3>Exames com desconto na Dasa</h3><p>A maior rede de laboratórios do Brasil.</p></div></article>
+      <article class="tile tile--photo"><img src="assets/img/m-farmacia.webp" alt="Cliente sendo atendida no balcão da farmácia" width="1000" height="667" loading="lazy" decoding="async"><div class="tile__body"><h3>Farmácias parceiras</h3><p>Remédio mais barato, todo mês.</p></div></article>
+      <article class="tile tile--pessego" id="beneficios"><h3>E ainda</h3>
+        <ul class="mini">
+          <li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-odonto"/></svg></span>Odontologia</li><li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-pet"/></svg></span>Pet</li>
+          <li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-protecao"/></svg></span>Assistência funeral</li><li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-clube"/></svg></span>+360 parceiros</li>
+          <li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-energia"/></svg></span>Energia EDC Coop</li><li><span class="ico ico--s"><svg aria-hidden="true"><use href="#i-viagem"/></svg></span>Viagens e seguros</li>
         </ul>
-      </div>
-      <div class="panel panel--pessego">
-        <h3 class="col__t">Economia</h3>
-        <ul class="plist">
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-exames"/></svg></span><div><b>Exames com desconto</b><small>Exames clínicos e de imagem na rede Dasa</small></div></li>
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-farmacia"/></svg></span><div><b>Farmácias parceiras</b><small>Remédio mais barato, todo mês</small></div></li>
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-energia"/></svg></span><div><b>Energia</b><small>Economia na conta de luz com a EDC Coop</small></div></li>
-          <li><span class="ico"><svg aria-hidden="true"><use href="#i-viagem"/></svg></span><div><b>Viagens e seguros</b><small>Sol &amp; Mar Turismo e Fator X Seguros</small></div></li>
-        </ul>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sec planos" id="planos">
+<section class="sec planos" id="planos" aria-labelledby="planos-t">
   <div class="wrap">
-    <h2 class="h2"><span class="mk">Escolha seu plano.</span></h2>
-    <p class="lead">Todos incluem pronto atendimento 24h e o Clube de Vantagens.</p>
+    <div class="sec-head sec-head--c"><h2 class="h2" id="planos-t"><span class="mk">Escolha seu plano.</span></h2>
+      <p class="lead">Todos incluem pronto atendimento 24h e o Clube de Vantagens. Contratação 100% online.</p></div>
+    <div class="pcards">
+      <article class="pcard pcard--hi"><div class="pcard__in">
+        <p class="pcard__name">Essencial<span class="ptag">Menos de R$ 2/dia</span></p>
+        <p class="pprice"><b>R$ 39,90</b><span>/mês</span></p>
+        <p class="pcard__line">Para cuidar de você no dia a dia.</p>
+        <a class="btn btn--w pcard__btn" href="https://www.cartaoconecta.com.br/cadastro?plano=essencial">Contratar Essencial</a>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Pronto atendimento médico 24/7</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Especialidades básicas por vídeo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepsicologia e telenutrição</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>SOS Dental</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Clube de Vantagens com +360 parceiros</span></li></ul>
+      </div></article>
+      <article class="pcard"><div class="pcard__in">
+        <p class="pcard__name">Viva +</p>
+        <p class="pprice"><b>R$ 49,90</b><span>/mês</span></p>
+        <p class="pcard__line">Tudo do Essencial, para a família e o pet.</p>
+        <a class="btn btn--p pcard__btn" href="https://www.cartaoconecta.com.br/cadastro?plano=viva-mais">Contratar Viva +</a>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Tudo do Essencial</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 1 dependente</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +2 dependentes por R$ 4,90/mês</span></li></ul>
+      </div></article>
+      <article class="pcard"><div class="pcard__in">
+        <p class="pcard__name">Pleno<span class="ptag">Mais completo</span></p>
+        <p class="pprice"><b>R$ 79,90</b><span>/mês</span></p>
+        <p class="pcard__line">Cobertura ampliada em saúde, odonto e pet.</p>
+        <a class="btn btn--p pcard__btn" href="https://www.cartaoconecta.com.br/cadastro?plano=pleno">Contratar Pleno</a>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Tudo do Viva +</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Especialidades ampliadas por vídeo</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Odontologia ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Veterinária ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 2 dependentes</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +3 dependentes por R$ 4,90/mês</span></li></ul>
+      </div></article>
+    </div>
+    <details class="compare"><summary>Comparar todos os benefícios<i aria-hidden="true"></i></summary>
     <div class="ptable-wrap" tabindex="0" role="region" aria-label="Tabela de planos">
       <table class="ptable">
         <caption class="sr">Comparativo dos planos Conecta Essencial, Viva + e Pleno</caption>
@@ -185,35 +180,10 @@
         </tr></tfoot>
       </table>
     </div>
-    <div class="pm">
-      <div class="pm__tabs" role="tablist" aria-label="Planos">
-        <button type="button" role="tab" id="pt-essencial" aria-controls="pm-essencial" aria-selected="true">Essencial</button>
-        <button type="button" role="tab" id="pt-viva" aria-controls="pm-viva" aria-selected="false" tabindex="-1">Viva +</button>
-        <button type="button" role="tab" id="pt-pleno" aria-controls="pm-pleno" aria-selected="false" tabindex="-1">Pleno</button>
-      </div>
-      <div class="pm__card pm__card--pl" id="pm-essencial" role="tabpanel" aria-labelledby="pt-essencial">
-        <p class="pm__name">Essencial <span class="ptag">Menos de R$ 2/dia</span></p>
-        <p class="pprice"><b>R$ 39,90</b><span>/mês</span></p>
-        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Pronto atendimento médico 24/7</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telemedicina especialidades básicas</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepsicologia e telenutrição</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>SOS Dental</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Clube de Vantagens com +360 parceiros</span></li></ul>
-        <a class="btn btn--w" href="https://www.cartaoconecta.com.br/cadastro?plano=essencial">Contratar Essencial</a>
-      </div>
-      <div class="pm__card" id="pm-viva" role="tabpanel" aria-labelledby="pt-viva" hidden>
-        <p class="pm__name">Viva +</p>
-        <p class="pprice"><b>R$ 49,90</b><span>/mês</span></p>
-        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Essencial</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 1 dependente</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +2 dependentes por R$ 4,90/mês</span></li></ul>
-        <a class="btn btn--p" href="https://www.cartaoconecta.com.br/cadastro?plano=viva-mais">Contratar Viva +</a>
-      </div>
-      <div class="pm__card" id="pm-pleno" role="tabpanel" aria-labelledby="pt-pleno" hidden>
-        <p class="pm__name">Pleno <span class="ptag">Mais completo</span></p>
-        <p class="pprice"><b>R$ 79,90</b><span>/mês</span></p>
-        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Viva +</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telemedicina especialidades ampliadas</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Odontologia ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Veterinária ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 2 dependentes</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +3 dependentes por R$ 4,90/mês</span></li></ul>
-        <a class="btn btn--p" href="https://www.cartaoconecta.com.br/cadastro?plano=pleno">Contratar Pleno</a>
-      </div>
-    </div>
+    </details>
     <p class="pnote">Taxa de adesão única de R$ 14,90, cobrada na primeira mensalidade. Dependente adicional: R$ 4,90/mês. Cartão de benefícios, não é plano de saúde: consulte as condições de uso e a rede disponível. Não sabe qual escolher? <a href="#contratar">Um consultor te ajuda</a>.</p>
   </div>
 </section>
-
 <section class="lead-sec" id="contratar" aria-labelledby="lead-t">
   <div class="wrap lead-sec__in">
     <div class="lead-sec__copy">
@@ -226,7 +196,7 @@
       </ul>
       <img class="lead-sec__img" src="assets/img/familia-lead.webp" alt="Pai, mãe e dois filhos sorrindo abraçados" width="1400" height="933" loading="lazy" decoding="async">
     </div>
-    <form class="lform" id="leadForm" novalidate>
+    <div class="bezel"><form class="lform" id="leadForm" novalidate>
       <div class="lform__body">
         <p class="lform__t">Receba atendimento em minutos</p>
         <label class="fld"><span>Seu nome</span><input name="nome" type="text" autocomplete="given-name" placeholder="Ex.: Mariana" required></label>
@@ -248,23 +218,13 @@
         <p class="lform__t">Pronto! Abrimos o WhatsApp com a sua mensagem.</p>
         <p>Envie a mensagem para falar com um consultor. Se o WhatsApp não abriu, <a href="#" id="leadRetry">toque aqui</a>.</p>
       </div>
-    </form>
+    </form></div>
   </div>
 </section>
 
-<section class="sec" id="como">
-  <div class="wrap split split--card">
-    <div>
-      <h2 class="h2"><span class="mk">Do cadastro ao atendimento em poucos minutos.</span></h2>
-      <ol class="steps">
-        <li><span class="ico"><svg aria-hidden="true"><use href="#i-plano"/></svg></span><div><b>Passo 1</b><h3>Escolha o plano</h3><p>Compare Essencial, Viva + e Pleno.</p></div></li>
-        <li><span class="ico"><svg aria-hidden="true"><use href="#i-online"/></svg></span><div><b>Passo 2</b><h3>Contrate online</h3><p>Pelo site ou pelo WhatsApp, sem burocracia.</p></div></li>
-        <li><span class="ico"><svg aria-hidden="true"><use href="#i-carteirinha"/></svg></span><div><b>Passo 3</b><h3>Receba a carteirinha digital</h3><p>Seu acesso chega na hora, direto no celular.</p></div></li>
-        <li><span class="ico"><svg aria-hidden="true"><use href="#i-usar"/></svg></span><div><b>Passo 4</b><h3>Contratou, já pode usar</h3><p>Médico por vídeo, exames e descontos onde estiver.</p></div></li>
-      </ol>
-    </div>
-    <div class="card-stage" aria-hidden="true">
-      <div class="card"><span class="card__dot"></span>
+<section class="sec como" id="como" aria-labelledby="como-t">
+  <div class="wrap como__in">
+    <div class="como__stage" aria-hidden="true"><div class="card"><span class="card__dot"></span>
         <svg class="card__net" viewBox="0 0 240 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><circle cx="70" cy="150" r="26"/><circle cx="182" cy="72" r="34"/><circle cx="128" cy="212" r="20"/><path d="M91.3 135.1L154.1 91.4M87.8 169.0L114.3 197.4M169.8 103.7L135.2 193.3"/></g></svg>
         <div class="card__top"><img src="assets/img/logo-conecta.png" alt="" width="30" height="30"><b>Conecta <span>Benefícios</span></b></div>
         <span class="card__badge">ATIVO</span>
@@ -274,6 +234,27 @@
           <div class="card__row"><div><span class="card__lbl">Plano</span><b>Conecta Pleno</b></div><div><span class="card__lbl">CPF</span><b>565.085.010-03</b></div></div>
         </div>
       </div>
+    </div>
+    <div>
+      <h2 class="h2" id="como-t"><span class="mk">Contratou, já pode usar.</span></h2>
+      <p class="lead">Do cadastro à primeira consulta em poucos minutos, 100% online.</p>
+      <ol class="steps">
+        <li><span class="ico"><svg aria-hidden="true"><use href="#i-plano"/></svg></span><div><b>Passo 1</b><h3>Escolha o plano</h3><p>Compare Essencial, Viva + e Pleno.</p></div></li>
+        <li><span class="ico"><svg aria-hidden="true"><use href="#i-online"/></svg></span><div><b>Passo 2</b><h3>Contrate online</h3><p>Pelo site ou pelo WhatsApp, sem burocracia.</p></div></li>
+        <li><span class="ico"><svg aria-hidden="true"><use href="#i-carteirinha"/></svg></span><div><b>Passo 3</b><h3>Receba a carteirinha digital</h3><p>Seu acesso chega na hora, direto no celular.</p></div></li>
+        <li><span class="ico"><svg aria-hidden="true"><use href="#i-usar"/></svg></span><div><b>Passo 4</b><h3>Contratou, já pode usar</h3><p>Médico por vídeo, exames e descontos onde estiver.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight depo" aria-labelledby="depo-t">
+  <div class="wrap">
+    <h2 class="h2" id="depo-t"><span class="mk">Quem usa, recomenda.</span></h2>
+    <div class="depos">
+      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real de um beneficiário sobre a teleconsulta de madrugada.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Essencial]</span></figcaption></figure>
+      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real sobre a economia em exames na Dasa ou na farmácia.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Viva +]</span></figcaption></figure>
+      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real sobre o atendimento com psicólogo ou para a família.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Pleno]</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -292,17 +273,6 @@
       <div class="ctas"><a class="btn btn--l" href="#" data-zap="Olá! Quero uma proposta do Conecta para minha empresa/entidade.">Quero uma proposta</a></div>
     </div>
     <div class="emp__img"><img src="assets/img/empresas.webp" alt="Equipe reunida em volta de uma mesa de trabalho" width="1200" height="801" loading="lazy" decoding="async"></div>
-  </div>
-</section>
-
-<section class="sec sec--tight depo" aria-labelledby="depo-t">
-  <div class="wrap">
-    <h2 class="h2" id="depo-t"><span class="mk">Quem usa, recomenda.</span></h2>
-    <div class="depos">
-      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real de um beneficiário sobre a teleconsulta de madrugada.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Essencial]</span></figcaption></figure>
-      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real sobre a economia em exames na Dasa ou na farmácia.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Viva +]</span></figcaption></figure>
-      <figure><svg class="depo__q" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h4l2-4V7H4v6h3zM14 17h4l2-4V7h-6v6h3z"/></svg><blockquote>[Depoimento real sobre o atendimento com psicólogo ou para a família.]</blockquote><figcaption><b>[Nome]</b><span>[Cidade], plano [Pleno]</span></figcaption></figure>
-    </div>
   </div>
 </section>
 
@@ -391,6 +361,6 @@
   <button class="btn btn--z" type="button" aria-expanded="false" aria-controls="zapBox"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-zap"/></svg>WhatsApp</button>
 </div>
 
-<script src="assets/js/main.js?v=14" defer></script>
+<script src="assets/js/main.js?v=15" defer></script>
 </body>
 </html>
