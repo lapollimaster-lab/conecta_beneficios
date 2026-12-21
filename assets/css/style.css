@@ -213,10 +213,16 @@ a{color:var(--roxo)}a:hover{color:var(--roxo-esc)}
 .ftr h4{font:700 14px/1 var(--body);letter-spacing:0;margin-bottom:16px}
 .ftr nav a{display:block;color:var(--txt2);text-decoration:none;font-size:15px;padding:5px 0}
 .ftr nav a:hover{color:var(--roxo)}
-.seals{list-style:none;margin:48px 0 0;padding:28px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 48px}
-.seals li{display:flex;align-items:center;gap:12px;line-height:1.3}
-.seals b{display:block;font-size:14.5px}.seals small{display:block;font-size:13px;color:var(--txt2)}
-.ftr__bot{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--txt2)}
+.seals-wrap{margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.seals-t{font:700 14px/1 var(--body);margin-bottom:16px}
+.seals{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.seal{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 18px 10px 10px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--txt);line-height:1.25;transition:border-color .2s}
+a.seal:hover{border-color:var(--roxo);color:var(--txt)}
+.seal__i{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:#E8F7EE;color:#15803D}
+.seal__i svg{width:24px;height:24px;stroke-width:1.8}
+.seal b{display:block;font-size:14px;font-weight:800;letter-spacing:-.005em}
+.seal small{display:block;font-size:12px;color:var(--txt2);margin-top:2px}
+.ftr__bot{margin-top:32px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--txt2)}
 
 /* whatsapp */
 .zap{position:fixed;right:24px;bottom:24px;z-index:80;display:flex;flex-direction:column;align-items:flex-end;gap:14px;transition:opacity .25s,transform .25s}
@@ -265,6 +271,7 @@ a{color:var(--roxo)}a:hover{color:var(--roxo-esc)}
   .stat:nth-child(n+3){border-top:1px solid var(--line)}
   .cols{grid-template-columns:1fr;gap:48px}
   .moments{grid-template-columns:1fr;gap:32px;margin-top:36px}
+  .seals li{flex:1 1 100%}
   .split--card{grid-template-columns:1fr}
   .hide-m{display:none}
   .ptable-wrap{display:none}
