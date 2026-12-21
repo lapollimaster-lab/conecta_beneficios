@@ -1,5 +1,5 @@
 (() => {
-  const WHATSAPP = '5500000000000'; // TODO: número oficial com DDI + DDD
+  const WHATSAPP = '5531990135638'; // WhatsApp oficial da campanha
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');

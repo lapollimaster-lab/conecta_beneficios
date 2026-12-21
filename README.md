@@ -15,7 +15,7 @@ sitemap.xml, llms.txt arquivos de SEO e GEO para o domínio oficial
 ```
 
 ## Antes de ir para o domínio oficial
-1. `assets/js/main.js`: trocar `WHATSAPP = '5500000000000'` pelo número oficial (DDI + DDD).
+1. `assets/js/main.js`: WhatsApp configurado como 5531990135638 (campanha). Trocar aqui se mudar.
 2. `index.html`: remover `<meta name="robots" content="noindex, nofollow">`.
 3. `robots.txt`: liberar indexação (instruções no próprio arquivo).
 4. Substituir depoimento, nº de beneficiários e CNPJ (marcados com colchetes).
