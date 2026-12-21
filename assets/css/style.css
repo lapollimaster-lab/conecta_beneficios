@@ -149,7 +149,8 @@ a{color:var(--roxo)}a:hover{color:var(--roxo-esc)}
 .yes{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .yes svg{width:18px;height:18px;stroke:var(--roxo);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .pl .yes svg{stroke:#fff}
-.no{color:#9C99A3}
+.no{color:#8A8691}
+.pl .no{color:#E5D6F8}
 .pnote{margin-top:20px;font-size:14.5px;color:var(--txt2)}
 
 /* passos */
