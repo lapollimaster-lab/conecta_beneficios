@@ -1,5 +1,6 @@
 (() => {
   const WHATSAPP = '5531990135638'; // WhatsApp oficial da campanha
+  const LEAD_ENDPOINT = ''; // opcional: URL do webhook (n8n, Supabase Edge Function) que recebe o lead em JSON
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -80,6 +81,33 @@
       if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
     });
   });
+
+  // formulário de lead → WhatsApp (+ webhook opcional)
+  const lf = $('#leadForm');
+  if (lf) {
+    const fone = lf.fone, nome = lf.nome, err = $('#leadErr');
+    fone.addEventListener('input', () => {
+      const d = fone.value.replace(/\D/g, '').slice(0, 11);
+      fone.value = d.length > 6 ? `(${d.slice(0, 2)}) ${d.slice(2, d.length - 4)}-${d.slice(-4)}` : d.length > 2 ? `(${d.slice(0, 2)}) ${d.slice(2)}` : d;
+    });
+    let waUrl = '';
+    const fail = (el, msg) => { el.setAttribute('aria-invalid', 'true'); err.textContent = msg; err.hidden = false; el.focus(); };
+    [nome, fone].forEach(el => el.addEventListener('input', () => { el.removeAttribute('aria-invalid'); err.hidden = true; }));
+    lf.addEventListener('submit', e => {
+      e.preventDefault();
+      const n = nome.value.trim(), f = fone.value.replace(/\D/g, ''), p = lf.plano.value;
+      if (n.length < 2) return fail(nome, 'Digite seu nome para o consultor saber com quem está falando.');
+      if (f.length < 10) return fail(fone, 'Digite o WhatsApp com DDD, por exemplo (31) 99999-9999.');
+      const lead = { nome: n, whatsapp: f, plano: p, origem: location.href, data: new Date().toISOString() };
+      if (LEAD_ENDPOINT) fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead), keepalive: true }).catch(() => {});
+      window.dataLayer?.push({ event: 'generate_lead', plano: p });
+      waUrl = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá! Sou ${n}. Quero falar com um consultor sobre o plano ${p}. Meu WhatsApp: ${fone.value}`)}`;
+      window.open(waUrl, '_blank', 'noopener');
+      $('.lform__body', lf).hidden = true;
+      const ok = $('#leadOk'); ok.hidden = false; ok.focus();
+    });
+    $('#leadRetry')?.addEventListener('click', e => { e.preventDefault(); window.open(waUrl, '_blank', 'noopener'); });
+  }
 
   hdrState();
 })();
