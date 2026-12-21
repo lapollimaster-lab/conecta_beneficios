@@ -1,0 +1,6 @@
+# Preview no GitHub Pages: sem indexação. No domínio oficial, trocar por:
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.cartaoconecta.com.br/sitemap.xml
+User-agent: *
+Disallow: /
