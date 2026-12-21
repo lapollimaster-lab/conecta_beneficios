@@ -41,11 +41,13 @@
 
   // header transparente sobre o hero; WhatsApp e barra só depois do hero
   const hdr = $('.hdr'), hero = $('.hero'), zap = $('.zap'), mbar = $('.mbar');
+  let inPlans = false;
+  new IntersectionObserver(([e]) => { inPlans = e.isIntersecting && mobile.matches; hdrState(); }, { threshold: .2 }).observe($('#planos'));
   const hdrState = () => {
     const y = scrollY, over = y < hero.offsetHeight - hdr.offsetHeight && mnav.hidden;
     hdr.classList.toggle('is-over', over);
     hdr.classList.toggle('is-scrolled', !over);
-    const past = y > hero.offsetHeight * .85;
+    const past = y > hero.offsetHeight * .85 && !inPlans;
     zap.classList.toggle('is-on', past || !box2.hidden);
     mbar.classList.toggle('is-on', past);
   };
@@ -64,5 +66,19 @@
   $$('[aria-controls="zapBox"]').forEach(b => b.addEventListener('click', () => toggleZap()));
   $('.zap__x')?.addEventListener('click', () => toggleZap(false));
   addEventListener('keydown', ev => { if (ev.key === 'Escape' && !box2.hidden) toggleZap(false); });
+  // planos no celular (abas)
+  const tabs = $$('.pm__tabs [role=tab]');
+  const pick = t => tabs.forEach(b => {
+    const on = b === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    $('#' + b.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => pick(b));
+    b.addEventListener('keydown', e => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus(); }
+    });
+  });
+
   hdrState();
 })();

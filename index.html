@@ -74,7 +74,7 @@
     aria-label="Médica atendendo mãe e filha no consultório, todas sorrindo"></video>
   <div class="hero__shade" aria-hidden="true"></div>
   <div class="wrap hero__copy">
-    <h1>Médico 24h no celular a partir de <span class="nw">R$ 39,90/mês.</span></h1>
+    <h1><em>Médico 24h</em> no celular a partir de <span class="nw"><em>R$ 39,90</em>/mês.</span></h1>
     <p class="hero__lead">Pronto atendimento, especialistas, odonto, pet e mais de 360 parceiros com desconto em um só cartão.</p>
     <div class="hero__ctas">
       <a class="btn btn--p" href="#planos">Ver planos</a>
@@ -170,7 +170,31 @@
         </tr></tfoot>
       </table>
     </div>
-    <p class="swipe" aria-hidden="true">Arraste a tabela para comparar os planos →</p>
+    <div class="pm">
+      <div class="pm__tabs" role="tablist" aria-label="Planos">
+        <button type="button" role="tab" id="pt-essencial" aria-controls="pm-essencial" aria-selected="true">Essencial</button>
+        <button type="button" role="tab" id="pt-viva" aria-controls="pm-viva" aria-selected="false" tabindex="-1">Viva +</button>
+        <button type="button" role="tab" id="pt-pleno" aria-controls="pm-pleno" aria-selected="false" tabindex="-1">Pleno</button>
+      </div>
+      <div class="pm__card" id="pm-essencial" role="tabpanel" aria-labelledby="pt-essencial">
+        <p class="pm__name">Essencial</p>
+        <p class="pprice"><b>R$ 39,90</b><span>/mês</span></p>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Pronto atendimento médico 24/7</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telemedicina especialidades básicas</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepsicologia e telenutrição</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>SOS Dental</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Clube de Vantagens com +360 parceiros</span></li></ul>
+        <a class="btn btn--p" href="https://www.cartaoconecta.com.br/cadastro?plano=essencial">Contratar Essencial</a>
+      </div>
+      <div class="pm__card" id="pm-viva" role="tabpanel" aria-labelledby="pt-viva" hidden>
+        <p class="pm__name">Viva +</p>
+        <p class="pprice"><b>R$ 49,90</b><span>/mês</span></p>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Essencial</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telepet</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 1 dependente</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +2 dependentes por R$ 4,90/mês</span></li></ul>
+        <a class="btn btn--p" href="https://www.cartaoconecta.com.br/cadastro?plano=viva-mais">Contratar Viva +</a>
+      </div>
+      <div class="pm__card pm__card--pl" id="pm-pleno" role="tabpanel" aria-labelledby="pt-pleno" hidden>
+        <p class="pm__name">Pleno <span class="ptag">Mais completo</span></p>
+        <p class="pprice"><b>R$ 79,90</b><span>/mês</span></p>
+        <ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Tudo do Viva +</b></span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Telemedicina especialidades ampliadas</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Odontologia ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Veterinária ampliada</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Assistência funeral com 2 dependentes</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Até +3 dependentes por R$ 4,90/mês</span></li></ul>
+        <a class="btn btn--w" href="https://www.cartaoconecta.com.br/cadastro?plano=pleno">Contratar Pleno</a>
+      </div>
+    </div>
     <p class="pnote">Taxa de adesão única de R$ 14,90, cobrada na primeira mensalidade. Dependente adicional: R$ 4,90/mês. Dúvidas? <a href="#" data-zap="Olá! Tenho dúvidas sobre qual plano escolher.">Fale com um consultor</a>.</p>
   </div>
 </section>
@@ -188,8 +212,7 @@
     </div>
     <div class="card-stage" aria-hidden="true">
       <div class="card">
-        <span class="card__disc"></span><span class="card__dot"></span>
-        <svg class="card__net" viewBox="0 0 24 24"><use href="#i-conexao"/></svg>
+        <svg class="card__net" viewBox="0 0 240 240" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"><circle cx="70" cy="150" r="26"/><circle cx="182" cy="72" r="34"/><circle cx="128" cy="212" r="20"/><path d="M91.3 135.1L154.1 91.4M87.8 169.0L114.3 197.4M169.8 103.7L135.2 193.3"/></g><circle cx="204" cy="40" r="13" fill="#FF7533"/></svg>
         <div class="card__top"><img src="assets/img/logo-conecta.png" alt="" width="30" height="30"><b>Conecta <span>Benefícios</span></b></div>
         <span class="card__badge">ATIVO</span>
         <div class="card__body">
