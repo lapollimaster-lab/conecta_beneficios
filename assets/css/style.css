@@ -60,13 +60,13 @@ a{color:var(--roxo)}a:hover{color:var(--roxo-esc)}
 /* HERO: vídeo em tela cheia, texto direto sobre o vídeo */
 .hero{position:relative;min-height:100vh;min-height:100svh;margin-top:calc(var(--hdr) * -1);display:flex;align-items:flex-end;overflow:hidden;background:#3a3438;color:#fff}
 .hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 35%}
-.hero__shade{position:absolute;inset:0;background:rgba(14,13,15,.34)}
+.hero__shade{position:absolute;inset:0;background:rgba(14,13,15,.2)}
 .hero__copy{position:relative;z-index:2;width:100%;padding-top:calc(var(--hdr) + 48px);padding-bottom:clamp(56px,11vh,120px)}
 .hero h1{--big:clamp(52px,7vw,108px);max-width:none;line-height:.95;letter-spacing:-.04em;text-shadow:0 2px 6px rgba(0,0,0,.3),0 4px 40px rgba(0,0,0,.45)}
 .h1s{font-size:calc(var(--big) / 2);letter-spacing:-.025em;font-weight:700}
-.h1b{display:block;font-size:var(--big);color:#C9A4F5;white-space:nowrap}
-.h1p{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.35em}
-.h1p .h1b{display:inline}
+.hero h1>.h1s{display:block;margin-bottom:.12em}
+.h1b{display:inline-block;font-size:var(--big);line-height:1;color:#fff;white-space:nowrap;background:#8445CC;padding:.04em .18em .1em;border-radius:.1em;text-shadow:none}
+.h1p{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.35em;row-gap:.1em;margin-top:.1em}
 .hero__lead{margin-top:24px;max-width:560px;font-size:clamp(17px,1.5vw,20px);line-height:1.5;font-weight:500;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45),0 2px 24px rgba(0,0,0,.5)}
 .hero__ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .vbtn{position:absolute;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--txt);display:grid;place-items:center;cursor:pointer}
@@ -262,7 +262,7 @@ a.seal:hover{border-color:var(--roxo);color:var(--txt)}
   .brand b{font-size:17px}.brand img{width:34px;height:34px}
   .hero{align-items:flex-end}
   .hero__video{object-position:72% 30%}
-  .hero h1{--big:clamp(46px,13.4vw,60px)}
+  .hero h1{--big:clamp(38px,11.2vw,56px)}
   .hero__lead{font-size:16.5px;margin-top:16px}
   .hero__ctas{margin-top:26px}.hero__ctas .btn{flex:1 1 100%}
   .hero__copy{padding-bottom:40px}
