@@ -32,7 +32,12 @@
   const hv = $('#heroVideo');
   if (mobile.matches) hv.poster = 'assets/img/hero-poster-m.webp';
   setupVideo(hv, $('#heroVbtn'), true);
-  const tv = $('#teleVideo'); setupVideo(tv, $('#teleVbtn'), false);
+  const tv = $('#teleVideo'), dv = $('#docVideo');
+  setupVideo(tv, $('#teleVbtn'), false);
+  dv.src = mobile.matches ? dv.dataset.sd : dv.dataset.hd;
+  dv.addEventListener('timeupdate', () => { if (dv.currentTime > 6.2) dv.currentTime = .3; }); // só o trecho da médica falando
+  tv.addEventListener('play', () => dv.play().catch(() => {}));
+  tv.addEventListener('pause', () => dv.pause());
   new IntersectionObserver(([e]) => {
     if (reduce.matches) return;
     e.isIntersecting ? tv.play().catch(() => {}) : tv.pause();
